@@ -8,7 +8,6 @@ import {
   Workflow,
   FileBarChart,
   Database,
-  Github,
   BarChart3,
   Gauge,
   Lightbulb,
@@ -104,14 +103,6 @@ export function Sidebar() {
             <p className="text-[12px] text-muted-foreground">No dataset loaded</p>
           </div>
         )}
-        <a
-          href="https://github.com"
-          target="_blank"
-          rel="noreferrer"
-          className="mt-3 flex items-center justify-center gap-2 text-[11px] text-muted-foreground hover:text-foreground transition-colors"
-        >
-          <Github className="w-3 h-3" /> View source
-        </a>
       </div>
     </aside>
   );
